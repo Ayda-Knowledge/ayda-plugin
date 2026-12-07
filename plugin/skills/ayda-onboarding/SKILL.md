@@ -10,10 +10,12 @@ cost and how to cite. The brief covers one scope: one role, team or
 project, over one period. Ask for the scope or the period when the
 request gives neither.
 
-1. **Open the scope.** Call `research_brief` once on the scope. When the
-   project has its own folder, pass `folder_contains` to every later call.
-   Done when you hold the brief's summary and its citations.
-2. **Fill the thin parts.** `search` for whichever of these the brief
+1. **Open the scope.** Call `ask` once on the scope, then read with
+   `get_record` the cited records, at most three, that carry the answer.
+   When the project has its own folder, pass `folder_contains` to every
+   later call. Done when you hold the answer, its citations and the text of
+   the records you read.
+2. **Fill the thin parts.** `search` for whichever of these the answer
    leaves thin: goals, vocabulary, current work, key decisions. Use at most
    four searches. Done when each of the four has evidence or is marked as
    not found.

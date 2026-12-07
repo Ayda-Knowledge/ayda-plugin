@@ -24,7 +24,7 @@ const WARNING = 'yellow'
 // member's own entry, or an organisation connector on claude.ai.
 const TODAY = /^mcp__.*ayda.*__today$/i
 const DECIDE = /^mcp__.*ayda.*__decide_open_loop$/i
-const ANSWERS = /^mcp__.*ayda.*__(ask|research_brief)$/i
+const ANSWERS = /^mcp__.*ayda.*__ask$/i
 
 const initial: LoopsState = { loops: null, error: null, busy: false }
 const loopsState = atom({ plugin: 'ayda', key: 'loops' } as const, initial)
