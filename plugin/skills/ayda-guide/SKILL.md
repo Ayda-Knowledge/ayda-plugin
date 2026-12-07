@@ -75,8 +75,8 @@ evidence. Say so beside the answer.
   stored history, or the evidence is gone): no narrower question helps;
   report the limit.
 
-`ask` and `research_brief` answer in `response_mode` `compact` unless the
-call passes `detail`. A compact answer keeps a citation's
+`ask` answers in `response_mode` `compact` unless the call passes
+`detail`. A compact answer keeps a citation's
 `temporal_assertions` only for a conflict or an item Ayda marks for review.
 For each other citation it leaves a count in `assertions_left_out` and
 names `temporal_assertions` in `detail_omitted`. When the task needs a

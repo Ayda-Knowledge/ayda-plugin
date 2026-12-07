@@ -5,7 +5,8 @@ Core owns the tool names, descriptions and input schemas. This script builds
 core's MCP runtime with no company name, lists its tools, and writes the graph
 tools to the mock. It leaves out the store tools (Shopify, WooCommerce and the
 store query tools): an installation lists them only when it connects a store,
-and the fictional eval company has none.
+and the fictional eval company has none. It turns the rerank model on, so the
+mock holds `find_records`, which core lists only with a rerank model.
 
 Run it with the Python of a core backend environment, from that backend
 directory, because it imports core:
@@ -36,6 +37,7 @@ async def server_tools() -> list[dict]:
     sys.path.insert(0, os.getcwd())
     for name in ("MCP_COMPANY_NAME", "MCP_COMPANY_ALIASES"):
         os.environ.pop(name, None)
+    os.environ["AYDA_ENGINE_RERANK"] = "cohere"
     from app.config import Settings
     from app.core import live_tools, query_maps
     from app.mcp.server import build_runtime
