@@ -38,9 +38,10 @@ it.
 
 | What | Why | How long |
 | --- | --- | --- |
-| Claude's client registration, your consent, and access and refresh tokens | To keep you signed in | Until you disconnect, or until the tokens expire: 30 days unused, or 90 days in all |
-| Who asked each question, from which client, when, the outcome, and which records were shown and cited | Your company's audit of who read what | The question text and record IDs expire after 30 days |
-| The tool name, outcome and response time of each request, with no question text and no identity | Diagnostics | 30 days |
+| Access and refresh tokens | To keep you signed in | Until they expire: 30 days unused, or 90 days in all. Disconnecting revokes them at once |
+| Claude's client registration and a record of your consent | To recognise Claude and show what you allowed | Kept after you disconnect, marked as revoked |
+| Who asked each question, from which client, when, the outcome, and which records were shown and cited | Your company's audit of who read what | The question text and record IDs expire after 30 days by default; your company can set from 1 to 365 days |
+| The tool name, outcome and response time of each request, with no question text and no identity | Diagnostics | 30 days by default; your company can set from 1 to 365 days |
 | A memory you approve (`remember`) or your verdict on one of your open loops (`decide_open_loop`) | You asked Ayda to save it | Under your company's retention rules |
 
 Ayda writes to your installation only through those two tools, and only after
@@ -59,7 +60,7 @@ to Ayda only on your own words:
 
 - Remove the Ayda connector in Claude under **Customize** → **Connectors**.
 - In Ayda, open **Connect your agent** and choose **Disconnect** on Claude.
-  This revokes Claude's tokens on your installation.
+  This revokes Claude's tokens and your consent on your installation.
 - To have your data in Ayda erased, ask your company's Ayda admin. An admin
   can erase a person's data from the installation.
 
