@@ -7,7 +7,7 @@
 
   <p>
     <a href="LICENSE"><img src="https://img.shields.io/badge/licence-MIT-6A00E9" alt="Licence: MIT" /></a>
-    <a href="CHANGELOG.md#140--2026-11-12"><img src="https://img.shields.io/badge/plugin-1.4.0-6A00E9" alt="Plugin version: 1.4.0" /></a>
+    <a href="CHANGELOG.md#150--2026-12-08"><img src="https://img.shields.io/badge/plugin-1.5.0-6A00E9" alt="Plugin version: 1.5.0" /></a>
     <a href="#skills"><img src="https://img.shields.io/badge/skills-7-2AB7FF" alt="Skills: 7" /></a>
   </p>
 

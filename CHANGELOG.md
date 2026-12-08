@@ -1,5 +1,18 @@
 # Changelog
 
+## 1.5.0 — 2026-12-08
+
+The skills no longer call `research_brief`, which Ayda core removed in 3.5.0.
+This release works with any core that 1.4.0 works with.
+
+- `ayda-onboarding` 1.4.0: it opens a brief with one `ask` on the scope, then
+  reads up to three of the cited records with `get_record`, in place of the
+  `research_brief` call.
+- `ayda-guide` 1.3.1: it describes the compact answer for `ask` alone.
+- [PRIVACY.md](PRIVACY.md) now covers the Ayda connector as well as the
+  skills, and the new [CONNECT.md](CONNECT.md) explains how to connect Ayda to
+  Claude.
+
 ## 1.4.0 — 2026-11-12
 
 The skills now read results as Ayda core 2.6.1 sends them. Install this
