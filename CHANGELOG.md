@@ -10,8 +10,9 @@ This release works with any core that 1.4.0 works with.
   `research_brief` call.
 - `ayda-guide` 1.3.1: it describes the compact answer for `ask` alone.
 - [PRIVACY.md](PRIVACY.md) now covers the Ayda connector as well as the
-  skills, and the new [CONNECT.md](CONNECT.md) explains how to connect Ayda to
-  Claude.
+  skills, and the new CONNECT.md explains how to connect Ayda to Claude. Both
+  are since parked on the branch
+  [`archive/connector-docs`](https://github.com/Ayda-Knowledge/ayda-plugin/tree/archive/connector-docs).
 
 ## 1.4.0 — 2026-11-12
 

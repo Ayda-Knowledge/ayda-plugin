@@ -98,8 +98,6 @@ Claude opens a sign-in page on the first call to Ayda.
 
 ### Claude apps (`claude.ai`, Desktop, and Cowork)
 
-[CONNECT.md](CONNECT.md) explains each step of connecting Ayda to Claude.
-
 1. Open **Customize > Plugins**, find **Ayda** in the directory, and install it.
 2. Connect your installation:
    - If your organisation already provides an Ayda connector, the skills use it.
@@ -116,8 +114,7 @@ connect your Ayda MCP server using Ayda's **Connect Your Agent** page.
 ## Data and privacy
 
 Claude sends requests only to the Ayda installation host you configure—never to
-AydaHQ or another service. [PRIVACY.md](PRIVACY.md) says what the connector
-sends and what your installation keeps.
+AydaHQ or another service.
 
 Skills write to Ayda only in two places, and only after your explicit approval:
 
@@ -147,8 +144,11 @@ the skills so the delta measures what the skills add. Latest scores live in
 | [`evals/`](evals/) | Behavioural eval suite and recorded results |
 | `scripts/`, `.github/` | Validation scripts, CI, and development tooling (not installed) |
 
-The OpenAI plugin-template package for ChatGPT and Codex is parked on the
-branch [`archive/openai-plugin-template`](https://github.com/Ayda-Knowledge/ayda-plugin/tree/archive/openai-plugin-template/openai).
+Two parked pieces of work live on branches: the OpenAI plugin-template package
+for ChatGPT and Codex on
+[`archive/openai-plugin-template`](https://github.com/Ayda-Knowledge/ayda-plugin/tree/archive/openai-plugin-template/openai),
+and the connector setup and privacy pages on
+[`archive/connector-docs`](https://github.com/Ayda-Knowledge/ayda-plugin/tree/archive/connector-docs).
 
 ## Contributing
 
