@@ -17,19 +17,15 @@ sees only what you may see.
 
 This works in Claude on the web, Claude Desktop and Cowork.
 
-1. In Claude, open **Customize** → **Connectors** and find **Ayda** in the
-   directory.
-2. Choose **Connect** and enter your Ayda address with `/mcp` at the end, for
+1. In Claude, open **Customize** → **Connectors**, then choose **Add** →
+   **Add custom connector**.
+2. Name it `Ayda` and enter your Ayda address with `/mcp` at the end, for
    example `https://acme.aydahq.com/mcp`.
-3. Sign in with your company account and allow access.
+3. Choose **Continue**, then **Add**.
+4. Choose **Connect**, sign in with your company account and allow access.
 
-On a Team or Enterprise plan, an Owner can add Ayda once for the whole
+On a Team or Enterprise plan, an Owner adds Ayda once for the whole
 organisation. Each member then chooses **Connect** next to Ayda and signs in.
-
-If your Ayda address does not end in `aydahq.com`, add Ayda as a custom
-connector instead: **Customize** → **Connectors** → **Add** → **Add custom
-connector**, name it `Ayda`, paste your address with `/mcp` at the end, then
-choose **Continue**, **Add** and **Connect**.
 
 In Claude Code, run:
 

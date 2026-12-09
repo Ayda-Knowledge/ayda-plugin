@@ -143,10 +143,12 @@ the skills so the delta measures what the skills add. Latest scores live in
 | Path | Holds |
 | --- | --- |
 | [`plugin/`](plugin/) | Installable plugin manifest, icon, and skills read by Claude |
-| [`openai/`](openai/) | OpenAI plugin-template manifests and listing for ChatGPT and Codex; [SUBMISSION.md](openai/SUBMISSION.md) builds and submits it |
 | [`mod/`](mod/) | Optional Claude Code mod for open loops and source cards (not installed; see [AGENTS.md](AGENTS.md#the-claude-code-mod)) |
 | [`evals/`](evals/) | Behavioural eval suite and recorded results |
 | `scripts/`, `.github/` | Validation scripts, CI, and development tooling (not installed) |
+
+The OpenAI plugin-template package for ChatGPT and Codex is parked on the
+branch [`archive/openai-plugin-template`](https://github.com/Ayda-Knowledge/ayda-plugin/tree/archive/openai-plugin-template/openai).
 
 ## Contributing
 
