@@ -147,6 +147,9 @@ the skills so the delta measures what the skills add. Latest scores live in
 | [`evals/`](evals/) | Behavioural eval suite and recorded results |
 | `scripts/`, `.github/` | Validation scripts, CI, and development tooling (not installed) |
 
+The OpenAI plugin-template package for ChatGPT and Codex is parked on the
+branch [`archive/openai-plugin-template`](https://github.com/Ayda-Knowledge/ayda-plugin/tree/archive/openai-plugin-template/openai).
+
 ## Contributing
 
 Read [CONTRIBUTING.md](CONTRIBUTING.md) before proposing a skill or fix. Report

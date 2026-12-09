@@ -1,16 +1,18 @@
 # Privacy
 
-Effective 8 December 2026.
+Effective 9 December 2026.
 
-This statement covers two things that connect Claude to Ayda:
+This statement covers two things that connect Claude, ChatGPT and Codex to
+Ayda:
 
 - **The Ayda connector:** the remote MCP server that each company's Ayda
   installation runs at `https://<installation>/mcp`.
-- **The Ayda plugin for Claude:** the skills in this repository.
+- **The Ayda plugin:** the skills in this repository.
 
 Your company's agreement with AydaHQ covers its installation, and
 [Anthropic's privacy policy](https://www.anthropic.com/legal/privacy) covers
-Claude.
+Claude, and [OpenAI's privacy policy](https://openai.com/policies/privacy-policy/)
+covers ChatGPT and Codex.
 
 ## Who holds your data
 
@@ -23,11 +25,12 @@ company's behalf.
 Neither the connector nor the plugin sends data to AydaHQ or to any other
 service, and neither has analytics or tracking.
 
-## What Claude sends to your installation
+## What your AI app sends to your installation
 
-When Claude calls an Ayda tool, it sends that tool's arguments, such as your
-question or a search phrase, to your company's installation with an access
-token for your account. Claude does not send the rest of your conversation.
+When Claude, ChatGPT or Codex calls an Ayda tool, it sends that tool's
+arguments, such as your question or a search phrase, to your company's
+installation with an access token for your account. The app does not send the
+rest of your conversation.
 
 The installation answers only from records your account can see, and cites
 each one. To write an answer, the installation sends your question and the
@@ -39,7 +42,7 @@ it.
 | What | Why | How long |
 | --- | --- | --- |
 | Access and refresh tokens | To keep you signed in | Until they expire: 30 days unused, or 90 days in all. Disconnecting revokes them at once |
-| Claude's client registration and a record of your consent | To recognise Claude and show what you allowed | Kept after you disconnect, marked as revoked |
+| Your AI app's client registration and a record of your consent | To recognise the app and show what you allowed | Kept after you disconnect, marked as revoked |
 | Who asked each question, from which client, when, the outcome, and which records were shown and cited | Your company's audit of who read what | The question text and record IDs expire after 30 days by default; your company can set from 1 to 365 days |
 | The tool name, outcome and response time of each request, with no question text and no identity | Diagnostics | 30 days by default; your company can set from 1 to 365 days |
 | A memory you approve (`remember`) or your verdict on one of your open loops (`decide_open_loop`) | You asked Ayda to save it | Under your company's retention rules |
@@ -58,9 +61,10 @@ to Ayda only on your own words:
 
 ## Disconnect and delete
 
-- Remove the Ayda connector in Claude under **Customize** → **Connectors**.
-- In Ayda, open **Connect your agent** and choose **Disconnect** on Claude.
-  This revokes Claude's tokens and your consent on your installation.
+- Remove the Ayda connector in Claude under **Customize** → **Connectors**,
+  or in ChatGPT under **Plugins**.
+- In Ayda, open **Connect your agent** and choose **Disconnect** on the app.
+  This revokes its tokens and your consent on your installation.
 - To have your data in Ayda erased, ask your company's Ayda admin. An admin
   can erase a person's data from the installation.
 
